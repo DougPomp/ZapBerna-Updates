@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baixar o Zap Berna</title>
+<meta name="description" content="Instalador do Zap Berna para Windows, o WhatsApp da equipe Berna.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon-berna.png">
+<style>
+  :root { --red: #bb0009; --gold: #ffd979; --gold-d: #594400; --char: #1a1c1c; --paper: #faf7f5; --muted: #6b5f5c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Karla, "Segoe UI", system-ui, sans-serif; background: var(--paper); color: var(--char); }
+  header { background: var(--red); border-bottom: 4px solid #765b00; padding: 18px 24px; display: flex; align-items: center; gap: 12px; }
+  header img { height: 40px; background: #fff; border-radius: 12px; padding: 4px 10px; }
+  header span { color: #fff; font: 800 20px Inter, "Segoe UI", sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 24px 64px; text-align: center; }
+  .icone { width: 112px; height: 112px; }
+  h1 { font: 800 40px/1.15 Inter, "Segoe UI", sans-serif; margin: 18px 0 8px; }
+  .sub { color: var(--muted); font-size: 18px; line-height: 1.5; margin: 0 0 28px; }
+  .ver { display: inline-block; padding: 5px 16px; border-radius: 999px; background: var(--gold); color: var(--gold-d); font-weight: 700; font-size: 14px; margin-bottom: 22px; }
+  .baixar { display: inline-flex; align-items: center; gap: 10px; padding: 16px 34px; border-radius: 999px; background: var(--red); color: #fff; font: 800 19px Inter, "Segoe UI", sans-serif; text-decoration: none; box-shadow: 0 6px 18px rgba(187,0,9,.25); }
+  .baixar:hover { filter: brightness(1.08); }
+  .req { color: var(--muted); font-size: 14px; margin: 14px 0 40px; }
+  .passos { text-align: left; background: #fff; border: 1px solid #eadfdb; border-radius: 24px; padding: 22px 28px; }
+  .passos h2 { font: 800 18px Inter, "Segoe UI", sans-serif; margin: 0 0 10px; }
+  .passos ol { margin: 0; padding-left: 20px; line-height: 1.7; }
+  .passos .nota { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
+  footer { text-align: center; color: #916f6a; font-size: 12px; letter-spacing: .06em; font-weight: 700; padding: 0 0 32px; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<header><img src="logo-berna.png" alt="Berna"><span>Zap Berna</span></header>
+<main>
+  <img class="icone" src="icone-zap-berna.svg" alt="">
+  <h1>Baixe o Zap Berna</h1>
+  <p class="sub">O WhatsApp da equipe Berna, com o Assistente Berna do lado. Depois de instalado, ele se atualiza sozinho.</p>
+  <span class="ver" id="ver">Versão mais recente</span><br>
+  <a class="baixar" id="baixar" href="https://github.com/DougPomp/ZapBerna-Updates/releases/latest/download/ZapBerna-Instalador.exe">⬇ Baixar para Windows</a>
+  <p class="req" id="req">Windows 10 ou 11, 64 bits</p>
+  <div class="passos">
+    <h2>Como instalar</h2>
+    <ol>
+      <li>Abra o arquivo <b>ZapBerna-Instalador.exe</b> que foi baixado.</li>
+      <li>Se o Windows mostrar <b>"O Windows protegeu o computador"</b>, clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.</li>
+      <li>Siga o instalador e abra o Zap Berna. Escaneie o QR Code com o WhatsApp da loja.</li>
+      <li>Na primeira vez, peça ao responsável para preencher o banco do Protheus em <b>Configurações &gt; Integrações</b>.</li>
+    </ol>
+    <p class="nota">O aviso do Windows aparece porque o instalador ainda não tem assinatura digital. As atualizações seguintes chegam sozinhas, sem esse aviso.</p>
+  </div>
+</main>
+<footer>ARTESANAL DESDE SEMPRE · <a href="https://github.com/DougPomp/ZapBerna-Updates/releases">todas as versões</a></footer>
+<script>
+  // mostra a versão mais recente (se o GitHub responder; senão o botão continua funcionando com o link fixo)
+  fetch('https://api.github.com/repos/DougPomp/ZapBerna-Updates/releases/latest')
+    .then(r => (r.ok ? r.json() : null))
+    .then(r => {
+      if (!r || !r.tag_name) return;
+      document.getElementById('ver').textContent = 'Versão ' + r.tag_name.replace(/^v/, '');
+      const exe = (r.assets || []).find(a => a.name === 'ZapBerna-Instalador.exe');
+      if (exe) document.getElementById('req').textContent = 'Windows 10 ou 11, 64 bits · ' + Math.round(exe.size / 1048576) + ' MB';
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

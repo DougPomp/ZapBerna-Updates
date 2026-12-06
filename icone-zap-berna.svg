@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+ <!-- Ícone do Zap Berna (opção B aprovada em 05/12/2026): dois balõezinhos, vermelho Berna e dourado. Gerar PNG/ICO: npx electron tools/gerar-icones.js -->
+ <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe49a"/><stop offset="1" stop-color="#e0ac1c"/></linearGradient></defs>
+ <rect x="10" y="10" width="236" height="236" rx="52" fill="#bb0009" stroke="#c99a10" stroke-width="10"/>
+ <rect x="24" y="24" width="208" height="208" rx="40" fill="none" stroke="#fff" stroke-width="5"/>
+ <g transform="translate(154 110) scale(1.5)"><path d="M0 -30C17 -30 30 -17 30 0C30 9 27.5 15.5 22.5 20.5L29 35L13.5 27.2C9.4 29 4.8 30 0 30C-17 30 -30 17 -30 0C-30 -17 -17 -30 0 -30Z" fill="url(#g)"/></g>
+ <g transform="translate(102 128) scale(1.65)"><path d="M0 -30C17 -30 30 -17 30 0C30 17 17 30 0 30C-5 30 -9.5 29 -13.5 27.2L-29 35L-22.5 20.5C-27.5 15.5 -30 9 -30 0C-30 -17 -17 -30 0 -30Z" fill="#fff" stroke="#bb0009" stroke-width="3"/><path d="M-12 -17H3C10 -17 14 -13.5 14 -8.5C14 -5 12 -2.5 9 -1.2C13 0 16 3 16 8C16 13.5 11.5 17 4 17H-12ZM-4 -10.5V-3.5H2C5 -3.5 6.3 -5 6.3 -7C6.3 -9.2 5 -10.5 2 -10.5ZM-4 3V10.5H3C6.5 10.5 8 9 8 6.7C8 4.4 6.5 3 3 3Z" fill="#bb0009" fill-rule="evenodd"/></g>
+ <g fill="#fff"><g transform="translate(150 60)"><path d="M0 -9L2.6 -2.6L9 0L2.6 2.6L0 9L-2.6 2.6L-9 0L-2.6 -2.6Z"/></g><g transform="translate(172 52)"><path d="M0 -9L2.6 -2.6L9 0L2.6 2.6L0 9L-2.6 2.6L-9 0L-2.6 -2.6Z"/></g><g transform="translate(194 60)"><path d="M0 -9L2.6 -2.6L9 0L2.6 2.6L0 9L-2.6 2.6L-9 0L-2.6 -2.6Z"/></g></g>
+</svg>
