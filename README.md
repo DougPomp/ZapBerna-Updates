@@ -1,6 +1,6 @@
-# Zap Berna · instaladores e atualizações
+# Zap+ Berna · instaladores e atualizações
 
-Este repositório guarda **só os instaladores** do Zap Berna para Windows, publicados nas
+Este repositório guarda **só os instaladores** do Zap+ Berna para Windows (produto Zap+; o programa instalado se chama "Zap Berna"), publicados nas
 [Releases](https://github.com/DougPomp/ZapBerna-Updates/releases), e a página de download.
 O código do app fica em outro repositório, privado.
 
