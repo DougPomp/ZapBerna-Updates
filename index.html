@@ -434,7 +434,7 @@ footer a{padding:10px 0;display:inline-block}
 
 <section class="band" id="manual"><div class="in">
   <h2>Manual</h2>
-  <p class="lead">O que cada parte faz e onde fica, conferido na versão 0.6.9.</p>
+  <p class="lead">O que cada parte faz e onde fica, conferido na versão 0.6.11.</p>
   <div class="busca"><input id="busca" type="search" placeholder="Buscar: lembrete, senha, pausa…" aria-label="Buscar no manual"><output id="achou" for="busca"></output></div>
   <div class="man"><nav class="idx" id="idx" aria-label="Capítulos do manual">
 <a href="#m-comecar">Primeiros passos</a><a href="#m-conversa">O Orbe na conversa</a><a href="#m-pilotom">Piloto automático</a><a href="#m-centralm">Central do Orbe</a><a href="#m-modulosm">Módulos</a><a href="#m-contasm">Contas, senha e backup</a><a href="#m-duvidas">Dúvidas comuns</a></nav><div id="caps">
@@ -568,8 +568,9 @@ $('heroi').addEventListener('click', () => falar((f + 1) % FALAS.length));
 const deFrente = window.zapOlhar($('heroi'));
 if (!window.zapSemMovimento) setInterval(() => { if (f || document.hidden || !deFrente()) return; cara('piscando'); setTimeout(() => { if (!f) cara('parado'); }, 140); }, 3700);
 const nave = window.zapFilme($('nave'), { entrada: 'chegada', laco: 'flutua', fim: () => { cena.classList.remove('voando'); } });
-$('dnv').hidden = !nave;
-$('dnv').addEventListener('click', () => { falar(0); cena.classList.add('voando'); nave.denovo(); });
+if (window.zapSemMovimento) $('dnv').textContent = 'Ver com animações 3D';
+$('dnv').hidden = !nave && !window.zapSemMovimento;
+$('dnv').addEventListener('click', () => { if (window.zapSemMovimento) return window.zapLigarMovimento(); falar(0); cena.classList.add('voando'); nave.denovo(); });
 window.zapFilme($('pnave'), { laco: 'piloto' });
 window.zapFilme($('anel'), { laco: 'anel' });
 document.querySelectorAll('.plano').forEach(e => window.zapInclina(e, 2.5));

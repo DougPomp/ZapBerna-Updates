@@ -2,7 +2,15 @@
 (() => {
   // carinha do Orbe em foto, a mesma do app
   window.zapRosto = nome => `<img src="3d/rosto-${nome}.webp" alt="" width="288" height="288">`;
-  const parado = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  // Quem desligou as animações no Windows vê a página parada, com um botão na capa para ligar só aqui (fica lembrado).
+  const pediuMenos = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let quer = false;
+  try { quer = localStorage.getItem('zapMovimento') === '1'; } catch { /* sem armazenamento: vale só o do sistema */ }
+  if (new URLSearchParams(location.search).has('animar')) quer = true;
+  const parado = pediuMenos && !quer;
+  window.zapLigarMovimento = () => {
+    try { localStorage.setItem('zapMovimento', '1'); location.reload(); } catch { location.search = '?animar'; }
+  };
   window.zapSemMovimento = parado;
 
   // Vídeo com fundo transparente: cada quadro traz a cor em cima e a transparência embaixo, e o WebGL junta as duas.
