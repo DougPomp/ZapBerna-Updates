@@ -3,65 +3,557 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Baixar o Zap+ Berna</title>
-<meta name="description" content="Instalador do Zap+ Berna para Windows, o WhatsApp da sua equipe.">
+<title>Zap+: WhatsApp para equipes com assistente inteligente</title>
+<meta name="description" content="O Zap+ junta o WhatsApp da sua equipe com o Orbe: ele sugere respostas, atende no piloto automático e mostra quem precisa de você. Baixe para Windows e veja o manual.">
+<link rel="canonical" href="https://dougpomp.github.io/ZapBerna-Updates/">
 <meta name="robots" content="noindex">
-<link rel="icon" href="favicon-berna.png">
+<meta name="author" content="Infomega Tech">
+<meta name="theme-color" content="#bb0009">
+
+<!-- Compartilhamento (WhatsApp, Facebook, LinkedIn, X) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zap+">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://dougpomp.github.io/ZapBerna-Updates/">
+<meta property="og:title" content="Zap+: WhatsApp para equipes com assistente inteligente">
+<meta property="og:description" content="Sugere respostas, atende no piloto automático e mostra quem precisa de você. Para Windows.">
+<meta property="og:image" content="https://dougpomp.github.io/ZapBerna-Updates/compartilhar.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="O Orbe, um robozinho dourado, descendo de um disco voador ao lado do nome Zap+">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zap+: WhatsApp para equipes com assistente inteligente">
+<meta name="twitter:description" content="Sugere respostas, atende no piloto automático e mostra quem precisa de você. Para Windows.">
+<meta name="twitter:image" content="https://dougpomp.github.io/ZapBerna-Updates/compartilhar.jpg">
+
+<link rel="icon" type="image/png" sizes="128x128" href="favicon-orbe.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://dougpomp.github.io/ZapBerna-Updates/#site",
+   "url": "https://dougpomp.github.io/ZapBerna-Updates/",
+   "name": "Zap+",
+   "inLanguage": "pt-BR"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://dougpomp.github.io/ZapBerna-Updates/#app",
+   "name": "Zap+",
+   "alternateName": "Zap+ Berna",
+   "url": "https://dougpomp.github.io/ZapBerna-Updates/",
+   "description": "O Zap+ junta o WhatsApp da sua equipe com o Orbe: ele sugere respostas, atende no piloto automático e mostra quem precisa de você. Baixe para Windows e veja o manual.",
+   "image": "https://dougpomp.github.io/ZapBerna-Updates/compartilhar.jpg",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Windows 10, Windows 11",
+   "inLanguage": "pt-BR",
+   "downloadUrl": "https://github.com/DougPomp/ZapBerna-Updates/releases/latest/download/ZapBerna-Instalador.exe",
+   "softwareHelp": {
+    "@type": "CreativeWork",
+    "url": "https://dougpomp.github.io/ZapBerna-Updates/#manual"
+   },
+   "featureList": [
+    "Sugestão de respostas",
+    "Piloto automático",
+    "Leitura de áudios, fotos, vídeos e arquivos",
+    "Funil de vendas e agenda",
+    "Envio para lista",
+    "Painel de atendimento"
+   ],
+   "publisher": {
+    "@type": "Organization",
+    "name": "Infomega Tech"
+   }
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Karla:wght@400;500;700&display=swap">
 <style>
-  :root { --red: #bb0009; --gold: #ffd979; --gold-d: #594400; --char: #1a1c1c; --paper: #faf7f5; --muted: #6b5f5c; }
-  * { box-sizing: border-box; }
-  body { margin: 0; font-family: Karla, "Segoe UI", system-ui, sans-serif; background: var(--paper); color: var(--char); }
-  header { background: var(--red); border-bottom: 4px solid #765b00; padding: 18px 24px; display: flex; align-items: center; gap: 12px; }
-  header img { height: 40px; background: #fff; border-radius: 12px; padding: 4px 10px; }
-  header span { color: #fff; font: 800 20px Inter, "Segoe UI", sans-serif; }
-  main { max-width: 680px; margin: 0 auto; padding: 48px 24px 64px; text-align: center; }
-  .icone { width: 112px; height: 112px; }
-  h1 { font: 800 40px/1.15 Inter, "Segoe UI", sans-serif; margin: 18px 0 8px; }
-  .sub { color: var(--muted); font-size: 18px; line-height: 1.5; margin: 0 0 28px; }
-  .ver { display: inline-block; padding: 5px 16px; border-radius: 999px; background: var(--gold); color: var(--gold-d); font-weight: 700; font-size: 14px; margin-bottom: 22px; }
-  .baixar { display: inline-flex; align-items: center; gap: 10px; padding: 16px 34px; border-radius: 999px; background: var(--red); color: #fff; font: 800 19px Inter, "Segoe UI", sans-serif; text-decoration: none; box-shadow: 0 6px 18px rgba(187,0,9,.25); }
-  .baixar:hover { filter: brightness(1.08); }
-  .req { color: var(--muted); font-size: 14px; margin: 14px 0 40px; }
-  .passos { text-align: left; background: #fff; border: 1px solid #eadfdb; border-radius: 24px; padding: 22px 28px; }
-  .passos h2 { font: 800 18px Inter, "Segoe UI", sans-serif; margin: 0 0 10px; }
-  .passos ol { margin: 0; padding-left: 20px; line-height: 1.7; }
-  .passos .nota { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
-  footer { text-align: center; color: #916f6a; font-size: 12px; letter-spacing: .06em; font-weight: 700; padding: 0 0 32px; }
-  footer a { color: inherit; }
+:root{color-scheme:light;--red:#bb0009;--red2:#8d0007;--gold:#ffd24d;--gold2:#ffe9ad;--ink:#1a1c1c;--soft:#5d504d;--line:#e8dcd7;--paper:#fff;--rose:#fdecea;--sand:#efe9e2;--led:#7ff3ff;--vis:#121416}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Karla,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Inter,"Segoe UI",sans-serif;line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h1{font-size:clamp(36px,5.2vw,60px);font-weight:800}
+h2{font-size:clamp(30px,3.8vw,46px);font-weight:800}
+h3{font-size:20px;font-weight:700;line-height:1.25}
+p{margin:0;max-width:66ch}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #1467d8;outline-offset:3px;border-radius:8px}
+.band{padding:clamp(56px,7vw,104px) max(5vw,18px)}
+.in{max-width:1200px;margin:0 auto}
+.lead{font-size:19px;color:var(--soft);margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 30px;border-radius:999px;background:var(--gold);color:var(--ink);font:800 18px Inter,"Segoe UI",sans-serif;text-decoration:none;box-shadow:0 5px 0 #a87a00;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 #a87a00}
+.btn svg{width:20px;height:20px}
+
+/* topo */
+.top{position:sticky;top:0;z-index:20;background:var(--red);color:#fff;border-bottom:3px solid var(--gold)}
+.top .in{display:flex;align-items:center;gap:22px;height:62px;padding:0 max(5vw,18px);max-width:none}
+.marca{display:flex;align-items:center;gap:10px;font:800 21px Inter,sans-serif;text-decoration:none;flex:none}
+.marca .orbe{width:36px}
+.top nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.top nav a{flex:none;padding:11px 12px;border-radius:999px;text-decoration:none;font-weight:700;font-size:16px}
+.top nav a:hover{background:rgba(255,255,255,.16)}
+.top .bx{flex:none;background:#fff;color:var(--red);padding:9px 18px;border-radius:999px;font:800 15px Inter,sans-serif;text-decoration:none}
+
+/* Orbe */
+.orbe{display:block;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6cf 0,#ffd979 30%,#c99a10 70%,#765b00 100%);flex:none}
+.orbe svg{display:block;width:100%;height:100%;overflow:visible}
+.orbe.tri{background:radial-gradient(circle at 35% 30%,#ffd1cb 0,#ff5a4f 30%,#bb0009 70%,#6d0004 100%)}
+.orbe.esp{background:radial-gradient(circle at 35% 30%,#fff3d6 0,#ffc04d 30%,#e08a00 70%,#8a5200 100%)}
+
+/* capa */
+.capa{background:radial-gradient(circle at 74% 46%,#e3101b 0,var(--red) 38%,var(--red2) 100%);color:#fff;overflow:hidden;padding-block:clamp(36px,4vw,56px) 0}
+.capa .in{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:center}
+.capa .txt{padding-bottom:clamp(40px,6vw,84px)}
+.capa .lead{color:#ffe4df;font-size:20px;margin:20px 0 30px;max-width:46ch}
+.vm{display:inline-block;margin-left:22px;padding:12px 0;font-weight:700}
+.req{margin-top:18px;color:#ffe4df;font-size:16px}
+.cena{position:relative;height:clamp(430px,44vw,570px);align-self:end}
+.cena>*{position:absolute}
+.disco{width:min(74%,390px);left:50%;top:0;transform:translateX(-50%);z-index:3}
+.disco svg{display:block;width:100%;overflow:visible}
+.feixe{left:50%;top:23%;width:88%;height:77%;transform:translateX(-50%);background:linear-gradient(#fffbe6e6,#ffe08a66 55%,#ffd97933);clip-path:polygon(38% 0,62% 0,100% 100%,0 100%)}
+.chao{left:-60%;right:-60%;bottom:-70px;height:130px;border-radius:50%;background:var(--red2)}
+.poca{left:50%;bottom:8px;width:72%;height:46px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,#ffe896,#ffd97955 62%,#ffd97900)}
+.cena button.heroi{border:0;background:none;padding:0;left:50%;bottom:30px;width:min(50%,262px);margin-left:calc(min(50%,262px)/-2);border-radius:50%;z-index:4}
+.bal{z-index:5;max-width:215px;padding:11px 15px;border-radius:18px;font-size:16px;line-height:1.35;color:var(--ink);background:#fff}
+.bal.c{left:0;top:33%;border-bottom-left-radius:4px}
+.bal.o{right:0;bottom:7%;background:#ffd9d4;border-bottom-right-radius:4px}
+.bal small{display:block;font-weight:700;color:var(--red);font-size:13px}
+@media(prefers-reduced-motion:no-preference){
+ .disco{animation:nave 4s ease-in-out 8}
+ .heroi .orbe{animation:boia 3.4s ease-in-out 10}
+ @keyframes nave{50%{transform:translate(-50%,-9px) rotate(-1.5deg)}}
+ @keyframes boia{50%{transform:translateY(-10px)}}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* demonstração */
+.demo{display:grid;grid-template-columns:minmax(0,350px) minmax(0,1fr);gap:28px;margin-top:38px;align-items:stretch}
+.ops{display:flex;flex-direction:column;gap:4px}
+.ops button{text-align:left;border:0;background:none;padding:10px 16px;border-radius:16px;min-height:44px}
+.ops b{display:block;font:700 17px/1.3 Inter,sans-serif}
+.ops span{color:var(--soft);font-size:15.5px;line-height:1.35;display:block}
+.ops button:hover{background:var(--rose)}
+.ops [aria-pressed=true]{background:var(--red);color:#fff}
+.ops [aria-pressed=true] span{color:#ffe0dc}
+.jan{border-radius:18px;overflow:hidden;background:var(--sand);display:flex;flex-direction:column;box-shadow:0 22px 50px -18px rgba(70,10,5,.42)}
+.jan header{background:var(--ink);color:#fff;display:flex;align-items:center;gap:9px;padding:9px 14px;font:700 14px Inter,sans-serif}
+.jan header .orbe{width:22px}
+.jan header i{margin-left:auto;font-style:normal;font-weight:500;color:#c9c4c0;font-size:13px}
+.conv{display:grid;grid-template-columns:52px minmax(0,1fr);flex:1}
+.barra{background:var(--red);border-right:3px solid #c99a10;display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 0}
+.barra svg{width:36px;height:36px;padding:8px;border-radius:50%;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.barra svg:first-child{background:#ffffff33}
+.barra svg:last-child{margin-top:auto}
+.chat{display:flex;flex-direction:column}
+.quem{display:flex;align-items:center;gap:10px;background:#f6f3f0;padding:9px 16px;font:700 16px Inter,sans-serif}
+.av{width:34px;height:34px;border-radius:50%;background:#ead9b6;color:#6b5200;display:grid;place-items:center;font:700 13px Inter,sans-serif;flex:none}
+.msgs{flex:1;padding:16px;display:flex;flex-direction:column;gap:8px;position:relative;min-height:470px}
+.m{max-width:78%;padding:8px 13px;border-radius:14px;background:#fff;font-size:16px;line-height:1.4;align-self:flex-start;border-top-left-radius:4px}
+.m.e{align-self:flex-end;background:#ffd9d4;border-radius:14px 4px 14px 14px}
+.m small{display:block;color:var(--red);font-weight:700;font-size:13px}
+.fala{display:flex;align-items:flex-end;justify-content:flex-end;gap:16px;margin-top:auto;padding-top:10px}
+.fala .orbe{width:84px}
+.nuv{position:relative;background:#fff;border:2px solid #d9ad2b;border-radius:26px;padding:16px 18px;flex:0 1 430px;font-size:16px;line-height:1.42}
+.nuv::before,.nuv::after{content:"";position:absolute;background:#fff;border:2px solid #d9ad2b;border-radius:50%}
+.nuv::before{width:15px;height:15px;right:-12px;bottom:18px}.nuv::after{width:9px;height:9px;right:-20px;bottom:10px}
+.nuv h4{font-size:16px;margin-bottom:8px}
+.nuv ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.nuv li{background:#f7f3ee;border-radius:12px;padding:8px 12px}
+.nuv li b{color:#6b5200}
+.campo{background:#f6f3f0;padding:10px 14px}.campo div{background:#fff;border-radius:999px;padding:9px 18px;color:#6d625e;font-size:16px}
+.nota{font-size:15px;color:var(--soft);margin-top:14px}
+
+/* carinhas */
+.caras{background:var(--rose)}
+.lista6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px 18px;margin-top:36px}
+.lista6 .orbe{width:min(100%,132px);margin:0 auto 14px}
+.lista6 div{text-align:center;font-size:16px;line-height:1.4;color:var(--soft)}
+.lista6 h3{color:var(--ink);font-size:18px;margin-bottom:4px}
+
+/* piloto */
+.pil{background:var(--vis);color:#fff}
+.pil .lead,.pil p{color:#c9d2d5}
+.pil .duas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.trilha{list-style:none;margin:34px 0 0;padding:0}
+.trilha li{position:relative;padding:0 0 24px 40px}
+.trilha li::before{content:"";position:absolute;left:4px;top:5px;width:15px;height:15px;border-radius:50%;background:var(--gold)}
+.trilha li:not(:last-child)::after{content:"";position:absolute;left:10px;top:24px;bottom:-2px;width:3px;background:#4c4326}
+.trilha h3{color:#fff;margin-bottom:3px}
+.tela{background:var(--sand);color:var(--ink);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:9px}
+.tela .av2{align-self:center;background:#fff;border-radius:999px;padding:5px 15px;font-size:14px;color:var(--soft);text-align:center}
+.tela .rep{align-self:stretch;background:var(--red);color:#fff;border-radius:14px;padding:12px 16px;font-size:16px;line-height:1.4}
+.regras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,52px);margin-top:clamp(36px,5vw,64px);border-top:2px solid #3a3f42;padding-top:34px}
+.regras ul{margin:12px 0 0;padding-left:19px;color:#c9d2d5}.regras li{margin-bottom:7px}
+.regras li::marker{color:var(--gold)}
+
+/* central */
+.abas{display:flex;gap:8px;margin:30px 0 16px;flex-wrap:wrap}
+.abas button{border:2px solid var(--line);background:#fff;border-radius:999px;padding:9px 20px;font:700 16px Inter,sans-serif;min-height:44px}
+.abas [aria-selected=true]{background:var(--red);border-color:var(--red);color:#fff}
+.quadro{background:#f7f5f3;padding:clamp(14px,2vw,24px)}
+.qtop{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.qtop .orbe{width:52px}
+.qtop b{font:800 21px Inter,sans-serif;display:block}
+.chave{margin-left:auto;display:flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:8px 16px;font-size:15px}
+.chave i{width:42px;height:24px;border-radius:99px;background:#1f8a4a;position:relative;flex:none}.chave i::after{content:"";position:absolute;right:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff}
+.hoje{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}
+.cx{background:#fff;border-radius:16px;padding:18px}
+.cx h4{font-size:16px;margin-bottom:12px}
+.ln{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line);line-height:1.35;flex-wrap:wrap}
+.ln div{flex:1 1 170px}.ln small{display:block;color:var(--soft);font-size:15px}
+.tag{border-radius:99px;padding:3px 11px;font-weight:700;font-size:14px;background:#ffe3df;color:#8d0007}.tag.y{background:#fff0c9;color:#6b4a00}.tag.g{background:#dff3e5;color:#145c31}
+.br{display:grid;grid-template-columns:136px minmax(0,1fr) 20px;gap:10px;align-items:center;font-size:15px;padding:5px 0}
+.br i{height:11px;border-radius:9px;background:var(--c);width:var(--w)}
+.kan{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(168px,1fr);gap:12px;overflow-x:auto;padding-bottom:8px}
+.kan>div{background:#ece7e2;border-radius:14px;padding:11px}
+.kan h4{font-size:14.5px;margin-bottom:9px;display:flex;justify-content:space-between}
+.card{background:#fff;border-radius:11px;padding:10px 12px;font-size:15px;line-height:1.35;margin-bottom:8px}
+.card b{display:block}.card small{color:var(--soft);font-size:14px;display:block}
+.demais{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin-top:36px}
+.demais p{color:var(--soft)}.demais h3{margin-bottom:4px}
+
+/* modulos */
+.mod{background:var(--sand)}
+.mods{margin-top:34px;border-top:2px solid var(--ink)}
+.mods article{display:grid;grid-template-columns:44px minmax(0,250px) minmax(0,1fr) auto;gap:8px 24px;align-items:center;padding:20px 0;border-bottom:1px solid #cfc4bb}
+.mods svg{width:42px;height:42px;padding:9px;border-radius:50%;background:var(--red);fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.sel{font-weight:700;font-size:14.5px;padding:5px 14px;border-radius:99px;background:#fff;white-space:nowrap}.sel.p{background:var(--gold)}
+
+/* instalar */
+.inst{background:var(--red);color:#fff}
+.inst .lead{color:#ffe4df}
+.pas{list-style:none;counter-reset:p;margin:36px 0 38px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+.pas li{counter-increment:p;border-top:3px solid var(--gold);padding-top:16px;color:#ffe4df;font-size:16.5px}
+.pas h3{color:#fff;margin-bottom:6px}.pas h3::before{content:counter(p) ". "}
+.pas b{color:#fff}
+
+/* manual */
+.busca{display:flex;gap:12px;align-items:center;margin:26px 0 8px;flex-wrap:wrap}
+.busca input{flex:1 1 280px;font:17px Karla,sans-serif;padding:13px 20px;border:2px solid var(--ink);border-radius:999px;min-height:52px;background:#fff;color:var(--ink)}
+.busca output:empty{display:none}.busca output{color:var(--soft);font-size:16px}
+.man{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(24px,5vw,64px);margin-top:26px}
+.idx{position:sticky;top:86px;align-self:start;display:flex;flex-direction:column;gap:2px}
+.idx a{text-decoration:none;padding:9px 14px;border-radius:12px;font-weight:700}
+.idx a:hover{background:var(--rose);color:var(--red)}
+.man section{margin-bottom:42px}
+.man section>h3{font-size:25px;font-weight:800;margin-bottom:10px}
+details{border-top:1px solid var(--line)}
+section details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:14px 40px 14px 0;font:700 17.5px/1.35 Inter,sans-serif;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:10px;top:20px;width:9px;height:9px;border:solid var(--red);border-width:0 3px 3px 0;transform:rotate(45deg);transition:transform .15s}
+[open]>summary::after{transform:rotate(-135deg);top:24px}
+summary:hover{color:var(--red)}
+.r{padding:0 0 18px}.r ol,.r ul{margin:0;padding-left:22px}.r li{margin-bottom:6px;max-width:66ch}.r p+p,.r p+ul,.r ul+p,.r ol+p,.r p+ol{margin-top:9px}
+kbd{font:700 14px Inter,sans-serif;background:var(--sand);border-radius:6px;padding:2px 8px;border-bottom:2px solid #c9bcb0}
+
+/* em breve */
+.brv{background:var(--gold)}
+.brv .lead{color:#473a10}
+.fila{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px;margin-top:38px}
+.fila article{grid-column:span 4;background:#fff;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:9px}
+.fila article:nth-child(-n+2){grid-column:span 6}
+.fila article:nth-child(n+6){grid-column:span 6}
+.fila p{font-size:16.5px;color:var(--soft)}
+.fila .ex{margin-top:auto;background:var(--rose);border-radius:12px;padding:11px 14px;font-size:15.5px;line-height:1.4;color:var(--ink)}
+.fila .ex b{color:var(--red)}
+
+footer{background:var(--ink);color:#d9d3cf;padding:44px max(5vw,18px)}
+footer .in{display:flex;flex-wrap:wrap;gap:22px 40px;align-items:center}
+footer img{height:38px;background:#fff;border-radius:10px;padding:4px 10px}
+footer p{font-size:15px;flex:1 1 380px}
+footer a{padding:10px 0;display:inline-block}
+
+@media(max-width:1020px){.lista6{grid-template-columns:repeat(3,minmax(0,1fr))}.pas{grid-template-columns:repeat(2,minmax(0,1fr))}.demo{grid-template-columns:minmax(0,1fr)}.ops{flex-direction:row;flex-wrap:wrap;gap:8px}.ops button{border:2px solid var(--line);border-radius:999px;padding:8px 16px}.ops [aria-pressed=true]{border-color:var(--red)}.ops span{display:none}.ops b{font-size:16px}}
+@media(max-width:860px){.top .in{gap:12px}.top nav{display:none}.top .bx{margin-left:auto}.capa .in,.pil .duas,.hoje,.man{grid-template-columns:minmax(0,1fr)}.capa .txt{padding-bottom:0}.cena{width:100%;max-width:520px;margin:0 auto}.regras,.demais{grid-template-columns:minmax(0,1fr)}.idx{position:static;flex-direction:row;flex-wrap:wrap;gap:6px}.idx a{border:2px solid var(--line);padding:7px 14px}.fila article,.fila article:nth-child(n){grid-column:span 12}.mods article{grid-template-columns:44px minmax(0,1fr)}.mods article p,.mods .sel{grid-column:2;justify-self:start}}
+@media(max-width:520px){.lista6{grid-template-columns:repeat(2,minmax(0,1fr))}.pas{grid-template-columns:minmax(0,1fr)}.conv{grid-template-columns:minmax(0,1fr)}.barra{display:none}.fala{gap:18px}.fala .orbe{width:58px}.nuv{padding:13px 14px}.bal{max-width:150px;font-size:15px;padding:9px 12px}.cena{height:410px}.btn{width:100%}.vm{margin:8px 0 -8px}.chave{margin-left:0}.br{grid-template-columns:118px minmax(0,1fr) 16px}}
 </style>
 </head>
 <body>
-<header><img src="logo-berna.png" alt="Berna"><span>Zap+ Berna</span></header>
+<div class="top"><div class="in">
+  <a class="marca" href="#inicio"><span class="orbe" data-r="parado"></span>Zap+</a>
+  <nav aria-label="Seções"><a href="#orbe">O Orbe</a><a href="#piloto">Piloto</a><a href="#central">Central</a><a href="#modulos">Módulos</a><a href="#manual">Manual</a><a href="#em-breve">Em breve</a></nav>
+  <a class="bx" href="#baixar">Baixar</a>
+</div></div>
+
 <main>
-  <img class="icone" src="icone-zap-berna.svg" alt="">
-  <h1>Baixe o Zap+ Berna</h1>
-  <p class="sub">O WhatsApp da sua equipe, com o Orbe (o assistente inteligente), piloto automático, triagem e envio para lista. Depois de instalado, ele se atualiza sozinho.</p>
-  <span class="ver" id="ver">Versão mais recente</span><br>
-  <a class="baixar" id="baixar" href="https://github.com/DougPomp/ZapBerna-Updates/releases/latest/download/ZapBerna-Instalador.exe">⬇ Baixar para Windows</a>
-  <p class="req" id="req">Windows 10 ou 11, 64 bits</p>
-  <div class="passos">
-    <h2>Como instalar</h2>
-    <ol>
-      <li>Abra o arquivo <b>ZapBerna-Instalador.exe</b> que foi baixado.</li>
-      <li>Se o Windows mostrar <b>"O Windows protegeu o computador"</b>, clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.</li>
-      <li>Siga o instalador e abra o Zap+ Berna. Escaneie o QR Code com o WhatsApp da loja.</li>
-      <li>Na primeira vez, peça ao responsável para preencher o banco do Protheus em <b>Configurações &gt; Integrações</b>.</li>
-    </ol>
-    <p class="nota">O aviso do Windows aparece porque o instalador ainda não tem assinatura digital. As atualizações seguintes chegam sozinhas, sem esse aviso.</p>
+<section class="band capa" id="inicio"><div class="in">
+  <div class="txt">
+    <h1>O WhatsApp da sua equipe agora tem o Orbe</h1>
+    <p class="lead">O Zap+ é o WhatsApp que você já conhece, no computador, com um assistente inteligente dentro da conversa. Ele sugere respostas, atende sozinho quando você deixa e avisa quem está esperando.</p>
+    <a class="btn" href="https://github.com/DougPomp/ZapBerna-Updates/releases/latest/download/ZapBerna-Instalador.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Baixar para Windows</a><a class="vm" href="#manual">Ver o manual</a>
+    <p class="req"><span data-ver>Versão mais recente</span> para Windows 10 ou 11, 64 bits<span data-mb></span></p>
   </div>
+  <div class="cena">
+    <div class="chao"></div><div class="feixe"></div><div class="poca"></div><div class="disco" id="disco"></div>
+    <button class="heroi" id="heroi" aria-label="Orbe: clique para mudar a carinha"><span class="orbe" data-r="parado"></span></button>
+    <div class="bal c">Oi! Vocês entregam no sábado?</div>
+    <div class="bal o"><small>Orbe</small><span id="diz">Oi, aqui é o Orbe! Já preparei uma resposta.</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="orbe"><div class="in">
+  <h2>Clique no Orbe e ele ajuda ali mesmo</h2>
+  <p class="lead">Ele fica no canto da conversa e só age quando você chama. Escolha uma opção para ver o que acontece.</p>
+  <div class="demo">
+    <div class="ops" id="ops">
+<button aria-pressed="true"><b>Sugerir resposta</b><span>Lê a conversa e dá 2 ou 3 opções</span></button>
+<button aria-pressed="false"><b>Melhorar o que escrevi</b><span>Corrige, deixa mais formal ou mais simpático</span></button>
+<button aria-pressed="false"><b>Ouvir e ler mídia</b><span>Transcreve áudio e descreve foto e vídeo</span></button>
+<button aria-pressed="false"><b>Ler arquivo</b><span>Resume PDF, Word, Excel, PowerPoint e nota fiscal</span></button>
+<button aria-pressed="false"><b>O que eu sei</b><span>A memória do Orbe sobre este cliente</span></button>
+<button aria-pressed="false"><b>Consulta rápida</b><span>Preço e estoque, com o sistema da empresa ligado</span></button>
+<button aria-pressed="false"><b>Pôr no funil</b><span>Acompanha a venda na Central</span></button>
+<button aria-pressed="false"><b>Lembrar de voltar aqui</b><span>Um alarme para retomar a conversa</span></button>
+</div>
+    <div class="jan" aria-live="polite">
+      <header><span class="orbe" data-r="parado"></span>Zap+<i>conversa de exemplo</i></header>
+      <div class="conv">
+        <div class="barra" aria-hidden="true" id="barra">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3"></rect><path d="M3.5 9.5h17M9.5 9.5v10"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9.5" cy="7.5" r="3.6"></circle><path d="M3 20.5c0-3.6 2.9-6.3 6.5-6.3 1.2 0 2.3.3 3.2.8"></path><circle cx="16.8" cy="16.3" r="3.3"></circle><path d="m19.3 18.8 2.2 2.2"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8.5 4.5v9L12 21l-8.5-4.5v-9zM3.5 7.5 12 12l8.5-4.5M12 12v9"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-7M12 20V4M19 20v-10"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"></path><circle cx="15" cy="7" r="2"></circle><circle cx="9" cy="17" r="2"></circle></svg></div>
+        <div class="chat">
+          <div class="quem"><span class="av">RL</span>Rafael Lima</div>
+          <div class="msgs">
+            <div class="m">Bom dia! Preciso de 4 cadeiras giratórias e 2 mesas de 1,20 m</div>
+            <div class="m">Com entrega e montagem, por favor</div>
+            <div class="m e"><small>Marina</small>Oi, Rafael! Já estou vendo para você.</div>
+            <div class="fala"><div class="nuv" id="nuv"></div><span class="orbe" id="orbe-demo" data-r="feito"></span></div>
+          </div>
+          <div class="campo"><div id="campo">Digite uma mensagem</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="nota">Nomes, produtos e valores desta página são inventados.</p>
+</div></section>
+
+<section class="band caras"><div class="in">
+  <h2>A carinha dele já conta o que está acontecendo</h2>
+  <div class="lista6" id="caras">
+<div><span class="orbe" data-r="parado"></span><h3>Tudo em dia</h3>É só clicar quando precisar.</div><div><span class="orbe" data-r="pensando"></span><h3>Pensando</h3>Está preparando uma resposta.</div><div><span class="orbe" data-r="digitando"></span><h3>Digitando</h3>O piloto está escrevendo.</div><div><span class="orbe" data-r="esperando"></span><h3>Cliente esperando</h3>Alguém está sem resposta há 10 minutos ou mais.</div><div><span class="orbe" data-r="triagem"></span><h3>Triagem pendente</h3>Faltam os dados do cliente.</div><div><span class="orbe" data-r="feito"></span><h3>Pronto</h3>A mensagem do piloto saiu.</div></div>
+</div></section>
+
+<section class="band pil" id="piloto"><div class="in">
+  <div class="duas">
+    <div>
+      <h2>Piloto automático: o Orbe atende, a equipe decide</h2>
+      <p class="lead">Ligado por você, ele responde os clientes com o que a empresa ensinou. O que precisa de gente, ele entrega para gente.</p>
+      <ol class="trilha">
+        <li><h3>Lê a conversa inteira</h3><p>Texto, áudio, foto, vídeo, PDF, Word, Excel, nota fiscal, link e localização.</p></li>
+        <li><h3>Responde com a sua Base de conhecimento</h3><p>Nome da empresa, produtos, horários, contatos e regras que você escreveu.</p></li>
+        <li><h3>Confere antes de enviar</h3><p>Se a resposta quebrar uma regra de segurança, ela não sai e a equipe é avisada.</p></li>
+        <li><h3>Digita no ritmo de uma pessoa</h3><p>Pausa para ler, "digitando…" e um intervalo entre as mensagens.</p></li>
+      </ol>
+    </div>
+    <div class="tela">
+      <div class="av2">Conversa de exemplo com o piloto ligado</div>
+      <div class="m">Vocês têm mesa de 1,20 m?</div>
+      <div class="m e"><small>Piloto</small>Temos sim, Ana! 😊 É para uso em escritório ou em casa?</div>
+      <div class="m">Escritório. Levando 20 unidades tem desconto?</div>
+      <div class="m e"><small>Piloto</small>Vou verificar isso com a equipe e te retorno por aqui, tudo bem?</div>
+      <div class="rep"><b>Ana Souza está aguardando a equipe</b><br>O piloto repassou: quer desconto para 20 unidades</div>
+      <div class="m e"><small>Marina, da equipe</small>Oi, Ana! Para 20 unidades consigo uma condição especial.</div>
+    </div>
+  </div>
+  <div class="regras">
+    <div><h3>Você escolhe quando ele atua</h3><ul><li>Só fora do horário de atendimento</li><li>Quando ninguém responde em alguns minutos</li><li>Sempre</li><li>Pausa de 30 minutos com um clique</li></ul></div>
+    <div><h3>Fica sempre com a equipe</h3><ul><li>Confirmar pedido e receber pagamento</li><li>Combinar entrega e prazo</li><li>Reclamações</li><li>Cliente que pede para falar com alguém</li></ul></div>
+    <div><h3>Limites que você controla</h3><ul><li>Respostas por conversa e por hora</li><li>Assuntos proibidos</li><li>Não mandar links ou preços</li><li>Nunca responde em grupos</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band" id="central"><div class="in">
+  <h2>A Central do Orbe mostra quem precisa de você</h2>
+  <p class="lead">Uma janela só para o dia, as vendas em andamento e os retornos combinados.</p>
+  <div class="abas" role="tablist" id="abas"><button role="tab" aria-selected="true" id="t-hoje">Hoje</button><button role="tab" aria-selected="false" id="t-funil">Funil</button><button role="tab" aria-selected="false" id="t-agenda">Agenda</button></div>
+  <div class="jan"><header><span class="orbe" data-r="parado"></span>Central do Orbe<i>exemplo</i></header><div class="quadro">
+    <div class="qtop"><span class="orbe" id="orbe-central" data-r="esperando"></span><div><b id="q-t">Hoje</b><span id="q-s"></span></div><div class="chave"><span><strong>Piloto automático</strong> ligado</span><i></i></div></div>
+    <div id="q"></div>
+  </div></div>
+  <div class="demais">
+    <div><h3>Funil que anda sozinho</h3><p>O Orbe põe a conversa no funil, muda a etapa e anota o que combinaram. O que você muda à mão, ele respeita.</p></div>
+    <div><h3>Memória de cada cliente</h3><p>Quem é, do que gosta, o que ficou pendente e se está satisfeito. Você vê tudo e pode mandar esquecer.</p></div>
+    <div><h3>Resumo do dia</h3><p>Num clique, ele junta as conversas de hoje numa leitura rápida e aponta quem vale retomar.</p></div>
+  </div>
+</div></section>
+
+<section class="band mod" id="modulos"><div class="in">
+  <h2>Módulos prontos e módulos sob medida</h2>
+  <p class="lead">O Orbe, o piloto, a Central, a triagem e as integrações vêm em todo Zap+. Clientes e Produtos são montados para cada empresa, ligados ao sistema que ela já usa.</p>
+  <div class="mods" id="mods">
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"></path></svg><h3>Envio para lista</h3><p>Manda uma mensagem para as suas listas do WhatsApp, uma pessoa por vez, com o nome de cada uma. Dá para agendar, anexar arquivo e ver quem respondeu e quem pediu.</p><span class="sel">Em todo Zap+</span></article>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-7M12 20V4M19 20v-10"></path></svg><h3>Painel de atendimento</h3><p>Quantos atendimentos, tempo da primeira resposta, quem atendeu (Orbe ou equipe), pedidos e gasto com a inteligência artificial.</p><span class="sel">Em todo Zap+</span></article>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 7.9 7.5 9.5 4.300-1.600 7.500-4.900 7.500-9.500V6zM9 12l2.200 2.200L15.200 10"></path></svg><h3>Triagem</h3><p>Na primeira mensagem do dia, pede nome e CPF ou CNPJ antes do atendimento e guarda os contatos novos.</p><span class="sel">Em todo Zap+</span></article>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9.5" cy="7.5" r="3.6"></circle><path d="M3 20.5c0-3.6 2.9-6.3 6.5-6.3 1.2 0 2.3.3 3.2.8"></path><circle cx="16.8" cy="16.3" r="3.3"></circle><path d="m19.3 18.8 2.2 2.2"></path></svg><h3>Clientes</h3><p>Busca por nome ou documento e mostra cadastro, situação financeira, últimos pedidos e o que a pessoa mais compra.</p><span class="sel p">Sob medida</span></article>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8.5 4.5v9L12 21l-8.5-4.5v-9zM3.5 7.5 12 12l8.5-4.5M12 12v9"></path></svg><h3>Produtos</h3><p>Preço, estoque e montagem do pedido, que vai pronto para o campo da conversa.</p><span class="sel p">Sob medida</span></article>
+</div>
+</div></section>
+
+<section class="band inst" id="baixar"><div class="in">
+  <h2>Instale em poucos minutos</h2>
+  <p class="lead">Este é o instalador do Zap+ Berna, a edição da Berna. As próximas versões chegam sozinhas.</p>
+  <ol class="pas">
+    <li><h3>Baixe e abra</h3>Abra o arquivo <b>ZapBerna-Instalador.exe</b>.</li>
+    <li><h3>Libere no Windows</h3>Se aparecer "O Windows protegeu o computador", clique em <b>Mais informações</b> e em <b>Executar assim mesmo</b>. O aviso existe porque o instalador ainda não tem assinatura digital.</li>
+    <li><h3>Conecte o WhatsApp</h3>No celular, abra <b>Aparelhos conectados</b>, toque em <b>Conectar aparelho</b> e aponte para o código da tela.</li>
+    <li><h3>Apresente a empresa</h3>Na Central do Orbe, preencha a <b>Base de conhecimento</b>. Peça ao responsável para preencher as <b>Integrações</b>.</li>
+  </ol>
+  <a class="btn" id="baixar-exe" href="https://github.com/DougPomp/ZapBerna-Updates/releases/latest/download/ZapBerna-Instalador.exe">Baixar para Windows</a>
+  <p class="req"><span data-ver>Versão mais recente</span><span data-mb></span>. <a href="https://github.com/DougPomp/ZapBerna-Updates/releases">Ver todas as versões</a></p>
+</div></section>
+
+<section class="band" id="manual"><div class="in">
+  <h2>Manual</h2>
+  <p class="lead">O que cada parte faz e onde fica, conferido na versão 0.6.7.</p>
+  <div class="busca"><input id="busca" type="search" placeholder="Buscar: lembrete, senha, pausa…" aria-label="Buscar no manual"><output id="achou" for="busca"></output></div>
+  <div class="man"><nav class="idx" id="idx" aria-label="Capítulos do manual">
+<a href="#m-comecar">Primeiros passos</a><a href="#m-conversa">O Orbe na conversa</a><a href="#m-pilotom">Piloto automático</a><a href="#m-centralm">Central do Orbe</a><a href="#m-modulosm">Módulos</a><a href="#m-contasm">Contas, senha e backup</a><a href="#m-duvidas">Dúvidas comuns</a></nav><div id="caps">
+<section id="m-comecar"><h3>Primeiros passos</h3><details open=""><summary>Como conecto o WhatsApp?</summary><div class="r"><p>Na tela de entrada, aponte o celular para o código (Aparelhos conectados, Conectar aparelho). Sem câmera, use <b>Entrar com código de 8 letras</b>.</p><p>A primeira sincronização pode levar alguns minutos.</p></div></details>
+<details open=""><summary>O que preencher primeiro?</summary><div class="r"><ol><li><b>Configurações, Integrações:</b> a chave da OpenAI, que liga a inteligência do Orbe, e o banco de dados da empresa, se houver.</li><li><b>Central do Orbe, Base de conhecimento:</b> nome da empresa, o que ela faz, contatos, tom de voz e regras. O botão <b>Ler o site</b> preenche boa parte; confira e salve.</li><li><b>Central do Orbe, Piloto automático:</b> dias e horário comercial.</li></ol><p>Sem o nome na Base, o Orbe atende sem dizer o nome de empresa nenhum.</p></div></details>
+<details><summary>O que são os botões da barra vermelha?</summary><div class="r"><ul><li><b>Central do Orbe:</b> dia, funil, agenda e piloto. O número mostra quantas coisas esperam por você.</li><li><b>Clientes</b> e <b>Produtos:</b> consultas no sistema da empresa.</li><li><b>Envio para lista:</b> uma mensagem para várias pessoas.</li><li><b>Painel de atendimento:</b> os números do dia.</li><li><b>Menu do app</b>, embaixo: Configurações e outras opções.</li></ul></div></details>
+<details><summary>Fechei a janela. Ele parou?</summary><div class="r"><p>Não. O Zap+ continua perto do relógio do Windows, com o ícone do Orbe. Um anel verde quer dizer que o piloto está ligado. Clique com o botão direito para pausar o piloto, abrir a Central ou o Painel.</p></div></details>
+</section>
+<section id="m-conversa"><h3>O Orbe na conversa</h3><details><summary>Como chamo o Orbe?</summary><div class="r"><p>Clique nele ou use <kbd>Ctrl</kbd> + <kbd>Espaço</kbd>. Se estiver na frente de algo, arraste para outro lugar. O botão direito abre as configurações, esconde o Orbe naquela conversa ou devolve ele ao canto.</p></div></details>
+<details><summary>A sugestão é enviada sozinha?</summary><div class="r"><p>Não. A opção escolhida vai para o campo da conversa. Você lê, muda se quiser e envia.</p></div></details>
+<details><summary>Quais mídias e arquivos ele lê?</summary><div class="r"><ul><li>Áudios, fotos e vídeos de até 3 minutos</li><li>PDF, Word, Excel, PowerPoint, CSV e TXT</li><li>Nota fiscal em XML</li><li>Foto de documento</li></ul></div></details>
+<details><summary>Como funciona o lembrete?</summary><div class="r"><p>Em <b>Lembrar de voltar aqui</b>, escolha 30 minutos, 1 hora, 3 horas, amanhã ou outro horário. Na hora, o Orbe avisa com som e um aviso do Windows a cada minuto, no máximo 10 vezes. Clicar no aviso abre a conversa e encerra o lembrete.</p></div></details>
+<details><summary>O contato não é cliente. E agora?</summary><div class="r"><p>Use <b>Ignorar este contato</b> no balão. O Orbe, o piloto e a triagem deixam de agir ali, e a conversa sai do funil e da memória. Para desfazer: Central, Jeito do Orbe, Contatos ignorados.</p></div></details>
+<details><summary>Por que não vejo a Consulta rápida?</summary><div class="r"><p>Ela só aparece com o banco de dados da empresa conectado.</p></div></details>
+</section>
+<section id="m-pilotom"><h3>Piloto automático</h3><details><summary>Como ligo e desligo?</summary><div class="r"><p>Na chave do topo da Central do Orbe. Também dá para clicar no Orbe da tela inicial ou no ícone perto do relógio. O piloto vem desligado.</p></div></details>
+<details><summary>Quando ele responde?</summary><div class="r"><ul><li><b>Fora do horário:</b> só com a loja fechada.</li><li><b>Ninguém responde em X minutos:</b> entra quando a equipe demora.</li><li><b>Sempre:</b> atende todas as conversas individuais.</li></ul><p>Fora do horário, o padrão é uma mensagem pronta dizendo quando a equipe volta. Você pode deixar a inteligência artificial responder também nesse período.</p></div></details>
+<details><summary>O que acontece na pausa de 30 minutos?</summary><div class="r"><p>Ele para e volta sozinho. Na volta, responde aos poucos quem escreveu durante a pausa e não teve resposta da equipe. Se o app foi fechado no meio, ele abre desligado e pergunta se você quer religar.</p></div></details>
+<details><summary>Quando ele chama a equipe?</summary><div class="r"><p>Quando o cliente pede uma pessoa, reclama, confirma o pedido, quer pagar ou combinar entrega, ou pergunta algo que ele não pode responder. A conversa vai para <b>Aguardando equipe</b> e para o topo do Hoje, com o motivo. O aviso toca a cada minuto, até 10 vezes, até alguém abrir. Sai de lá quando a equipe responde ou clica em <b>Resolvido</b>.</p></div></details>
+<details><summary>Quais proteções existem?</summary><div class="r"><p>Ficam na aba <b>Segurança</b> da Central:</p><ul><li>Limite de respostas por conversa no dia e no total por hora</li><li>Assuntos proibidos, um por linha</li><li>Nunca pedir nem repetir cartão, senha ou código</li><li>Opções para não mandar links, não informar preços e responder curto</li></ul></div></details>
+<details><summary>Como paro o piloto numa conversa só?</summary><div class="r"><p>Clique em <b>Pausar aqui</b>, na faixa da conversa. Para ele voltar, clique em <b>Devolver ao piloto</b>.</p></div></details>
+<details><summary>Onde vejo o que ele fez?</summary><div class="r"><p>Na aba <b>Registro do piloto</b>, por dia ou pelo mês: respostas, resumos de pedido, chamadas da equipe e falhas. Clique numa linha para abrir a conversa.</p></div></details>
+<details><summary>Como mudo o ritmo da digitação?</summary><div class="r"><p>Na aba <b>Humanização</b>: velocidade, pausa para ler, intervalo entre mensagens e se textos longos viram duas ou três mensagens.</p></div></details>
+</section>
+<section id="m-centralm"><h3>Central do Orbe</h3><details><summary>O que aparece no Hoje?</summary><div class="r"><p>Conversas repassadas pelo piloto, lembretes na hora, triagens e clientes esperando. Embaixo ficam <b>O Orbe percebeu</b>, com clientes insatisfeitos, oportunidades e conversas para retomar, e o <b>Resumo do dia</b>.</p></div></details>
+<details><summary>Qual é a diferença entre Visto e Ignorar?</summary><div class="r"><p><b>Visto</b> tira a conversa da lista até o cliente escrever de novo. <b>Ignorar</b> é para quem não é cliente e vale até você desfazer.</p></div></details>
+<details><summary>Como uso o funil?</summary><div class="r"><p>São sete etapas: Novo, Aguardando equipe, Em atendimento, Orçamento enviado, Aguardando cliente, Fechado e Perdido. Arraste o cartão para mudar ou clique nele para pôr valor, anotação ou motivo da perda. Com o <b>Funil automático</b> ligado, o Orbe move os cartões, menos os que você mudou à mão.</p></div></details>
+<details><summary>O que o Orbe guarda na memória?</summary><div class="r"><p>Quem é o cliente, preferências, pendências, humor e oportunidades. Ele analisa sozinho até 30 conversas por dia, e você pode mudar o limite ou desligar em <b>Jeito do Orbe</b>. Ali também dá para mandar esquecer um cliente.</p></div></details>
+<details><summary>Dá para mudar os sons e as animações?</summary><div class="r"><p>Sim, em <b>Jeito do Orbe</b>: três estilos de som, volume, animações, a entrada no disco voador, de quanto em quanto tempo ele relembra e o que aparece no balão.</p></div></details>
+</section>
+<section id="m-modulosm"><h3>Módulos</h3><details><summary>Como faço um envio para lista?</summary><div class="r"><ol><li>Crie a lista no próprio WhatsApp e escolha-a na janela de envio. Grupos ficam de fora.</li><li>Escreva até 5 versões da mensagem. <b>{nome}</b> vira o primeiro nome e <b>{oi|olá}</b> sorteia uma opção.</li><li>Anexe um arquivo de até 16 MB, se quiser.</li><li>Mande um teste para o seu número.</li><li>Comece agora ou agende dia e hora.</li></ol><p>Mande só para quem espera receber. O WhatsApp pode bloquear números que enviam muitas mensagens não pedidas. O padrão é de até 80 envios por dia, dentro do horário e com intervalo entre cada um.</p></div></details>
+<details><summary>Posso fechar a janela durante o envio?</summary><div class="r"><p>Pode fechar a janela, mas deixe o Zap+ aberto e o WhatsApp conectado. Dá para pausar, retomar ou parar. Em <b>Resultados</b> você vê respostas e pedidos por até 7 dias.</p></div></details>
+<details><summary>Como funciona a triagem?</summary><div class="r"><p>Ligada em <b>Configurações, Triagem</b>, ela pede nome, sobrenome e CPF ou CNPJ na primeira mensagem do dia. Até lá, o campo de resposta fica coberto. Quem atende pode corrigir os dados ou liberar sem documento. Os contatos novos podem ser exportados para planilha.</p></div></details>
+<details><summary>O que o Painel de atendimento mostra?</summary><div class="r"><p>Atendimentos, pedidos e valor, primeira resposta, duração, quem atendeu e gasto com inteligência artificial. O dia pode ser exportado para planilha.</p></div></details>
+<details><summary>Como consulto clientes e monto pedidos?</summary><div class="r"><p>Em <b>Clientes</b>, digite o nome ou o começo do CPF ou CNPJ. Em <b>Produtos</b>, clique no + de cada item ou use <b>Montar pela conversa com IA</b>. Depois, <b>Colocar na conversa</b> deixa o pedido pronto para você revisar e enviar.</p><p>O Zap+ só lê o sistema da empresa. Ele não altera cadastro nem grava pedido lá.</p></div></details>
+<details><summary>Posso desligar um módulo?</summary><div class="r"><p>Sim, em <b>Configurações, Módulos</b>. Vale para a conta aberta, depois de reiniciar. Nada é apagado.</p></div></details>
+</section>
+<section id="m-contasm"><h3>Contas, senha e backup</h3><details><summary>Posso usar mais de um número?</summary><div class="r"><p>Sim. Cada conta tem as suas integrações, Base, memória, funil, sons e avisos. Uma conta nova começa vazia. Troque de conta pelo topo da janela.</p></div></details>
+<details><summary>Como tranco o app?</summary><div class="r"><p>Clique no cadeado do topo. Na primeira vez, crie uma senha. Trancado, os avisos aparecem sem nome nem texto, e o piloto e os envios continuam. A senha protege a tela; ela não criptografa os arquivos do computador.</p></div></details>
+<details><summary>Esqueci a senha</summary><div class="r"><p>Clique em <b>Esqueci a senha</b>. Um código de 6 números chega na conversa do WhatsApp com o próprio número da conta e vale 10 minutos.</p></div></details>
+<details><summary>Como faço backup?</summary><div class="r"><p>Em <b>Configurações</b>, use <b>Backup das configurações</b>. Com uma senha de backup, as senhas e chaves das integrações vão junto, protegidas. As contas do WhatsApp e o registro do piloto não vão.</p></div></details>
+</section>
+<section id="m-duvidas"><h3>Dúvidas comuns</h3><details><summary>O Orbe tem custo de uso?</summary><div class="r"><p>Ele usa a chave da OpenAI da própria empresa, cobrada pelo uso. O gasto estimado aparece em Integrações e no Painel de atendimento.</p></div></details>
+<details><summary>Para onde vão as conversas?</summary><div class="r"><p>Os dados do Zap+ ficam no computador, separados por conta. Quando o Orbe usa inteligência artificial, o trecho da conversa, o áudio ou o arquivo necessário vai para a OpenAI.</p></div></details>
+<details><summary>Como atualizo?</summary><div class="r"><p>Ele procura versões novas ao abrir e a cada 4 horas, baixa em segundo plano e instala quando você reinicia. Para procurar na hora: <b>Configurações, Atualizações</b>.</p></div></details>
+<details><summary>O WhatsApp não conecta</summary><div class="r"><p>Confira a internet e veja se o celular ainda mostra o computador em Aparelhos conectados. Se demorar, use <b>Tentar de novo</b> ou <b>Ver o que está acontecendo</b> na tela de entrada.</p></div></details>
+<details><summary>Preço e estoque não aparecem</summary><div class="r"><p>O computador precisa estar na rede da empresa. Confira a conexão em <b>Configurações, Integrações</b>, com o botão <b>Testar conexão</b>.</p></div></details>
+</section>
+</div></div>
+</div></section>
+
+<section class="band brv" id="em-breve"><div class="in">
+  <h2>O que o Orbe vai aprender a seguir</h2>
+  <p class="lead">Estas funções já estão desenhadas, mas ainda não existem no programa. O manual de cada uma entra aqui quando ela sair.</p>
+  <div class="fila" id="fila">
+<article><h3>Aprender com a equipe</h3><p>Quando o piloto não sabe e alguém responde, o Orbe pergunta se pode guardar aquela resposta para a próxima vez.</p><div class="ex"><b>Posso aprender isso?</b> Vocês entregam no sábado? Sim, até as 13h.</div></article>
+<article><h3>Testar o piloto</h3><p>Uma conversa de mentira para ver como ele responderia, e por quê, antes de ligar com clientes de verdade.</p><div class="ex"><b>Você, como cliente:</b> consegue 10% se eu levar 20 cadeiras?</div></article>
+<article><h3>Retomar quem pediu preço</h3><p>Mostra quem recebeu orçamento e sumiu, com uma mensagem pronta para você revisar e enviar.</p><div class="ex"><b>Rafael Lima</b> está sem responder há 3 dias.</div></article>
+<article><h3>Orçamento em PDF</h3><p>O Orbe monta o orçamento pela conversa, você confere e envia o PDF ali mesmo.</p><div class="ex"><b>Total R$ 3.250,00</b>, com validade e observações.</div></article>
+<article><h3>Resumo da semana</h3><p>Toda segunda, os números do atendimento chegam no WhatsApp de quem cuida da empresa.</p><div class="ex"><b>128 atendimentos,</b> 84 só com o piloto.</div></article>
+<article><h3>Clientes sumidos</h3><p>Com o sistema da empresa ligado, avisa quem comprava sempre e parou.</p><div class="ex"><b>Padaria Sol</b> comprava a cada 15 dias e está há 47 sem comprar.</div></article>
+<article><h3>Nota do atendimento</h3><p>O cliente dá uma nota de 1 a 5 depois da conversa. Nota baixa avisa a equipe na hora.</p><div class="ex"><b>4,6 de 5</b> na média de 38 respostas.</div></article>
+</div>
+</div></section>
 </main>
-<footer>ARTESANAL DESDE SEMPRE · <a href="https://github.com/DougPomp/ZapBerna-Updates/releases">todas as versões</a></footer>
+
+<footer><div class="in"><img src="logo-berna.png" alt="Berna"><p>Zap+ Berna, desenvolvido por Infomega Tech. O Zap+ é um programa independente, sem vínculo com o WhatsApp, que é marca da Meta.</p><a href="https://github.com/DougPomp/ZapBerna-Updates/releases">Todas as versões</a><a href="#inicio">Voltar ao topo</a></div></footer>
+
+<script src="orbe.js"></script>
 <script>
-  // mostra a versão mais recente (se o GitHub responder; senão o botão continua funcionando com o link fixo)
-  fetch('https://api.github.com/repos/DougPomp/ZapBerna-Updates/releases/latest')
-    .then(r => (r.ok ? r.json() : null))
-    .then(r => {
-      if (!r || !r.tag_name) return;
-      document.getElementById('ver').textContent = 'Versão ' + r.tag_name.replace(/^v/, '');
-      const exe = (r.assets || []).find(a => a.name === 'ZapBerna-Instalador.exe');
-      if (exe) document.getElementById('req').textContent = 'Windows 10 ou 11, 64 bits · ' + Math.round(exe.size / 1048576) + ' MB';
-    })
-    .catch(() => {});
+{
+const $ = id => document.getElementById(id);
+const rosto = (el, r) => { el.dataset.r = r; el.innerHTML = window.__zbOrbeRosto(r); el.classList.toggle('tri', r === 'triagem'); el.classList.toggle('esp', r === 'esperando'); };
+const orbe = r => `<span class="orbe" data-r="${r}"></span>`;
+
+// demonstração do balão: [nome, descrição, carinha, balão, texto que iria para o campo]
+const li = a => `<ul>${a.map(x => `<li>${x}</li>`).join('')}</ul>`;
+const OPS = [
+  ['Sugerir resposta', 'Lê a conversa e dá 2 ou 3 opções', 'feito', '<h4>Escolha uma resposta</h4>' + li(['Bom dia, Rafael! Temos as cadeiras e as mesas. Qual é o endereço da entrega?', 'Oi, Rafael! Já vou conferir as peças para você. Prefere mesa branca ou madeirada?']), 'Bom dia, Rafael! Temos as cadeiras e as mesas. Qual é o endereço da entrega?'],
+  ['Melhorar o que escrevi', 'Corrige, deixa mais formal ou mais simpático', 'feito', '<h4>Três jeitos de dizer</h4>' + li(['<b>Corrigido:</b> Temos sim, vou ver o prazo.', '<b>Mais formal:</b> Temos sim. Vou verificar o prazo de entrega.', '<b>Mais simpático:</b> Temos sim! 😊 Já vejo o prazo para você.']), 'temos sim vou ver o praso'],
+  ['Ouvir e ler mídia', 'Transcreve áudio e descreve foto e vídeo', 'pensando', '<h4>O que o cliente mandou</h4>' + li(['<b>Áudio:</b> "As cadeiras são para uma sala de reunião, se der para ser preta, melhor."', '<b>Foto:</b> sala com parede clara e uma mesa oval de madeira.'])],
+  ['Ler arquivo', 'Resume PDF, Word, Excel, PowerPoint e nota fiscal', 'feito', '<h4>Lista de compras.pdf</h4>' + li(['4 cadeiras giratórias com braço', '2 mesas retas de 1,20 m', 'Entrega no térreo, com montagem'])],
+  ['O que eu sei', 'A memória do Orbe sobre este cliente', 'parado', '<h4>Rafael Lima</h4>' + li(['<b>Quem é:</b> está montando um escritório com um sócio', '<b>Prefere:</b> cadeiras pretas e entrega de manhã', '<b>Pendente:</b> confirmar o endereço', '<b>Humor:</b> animado'])],
+  ['Consulta rápida', 'Preço e estoque, com o sistema da empresa ligado', 'feito', '<h4>Cadeira giratória com tela</h4>' + li(['<b>Preço:</b> R$ 489,00', '<b>Estoque:</b> 12 unidades'])],
+  ['Pôr no funil', 'Acompanha a venda na Central', 'parado', '<h4>Em que etapa está?</h4>' + li(['Em atendimento', 'Orçamento enviado', 'Aguardando cliente', 'Fechado'])],
+  ['Lembrar de voltar aqui', 'Um alarme para retomar a conversa', 'alerta', '<h4>Quando eu te chamo?</h4>' + li(['Em 30 minutos, 1 hora ou 3 horas', 'Amanhã às 9h ou às 14h', 'Outro horário'])],
+];
+function mostrar(i) {
+  const o = OPS[i];
+  [...$('ops').children].forEach((b, k) => b.setAttribute('aria-pressed', k === i));
+  $('nuv').innerHTML = o[3]; $('campo').textContent = o[4] || 'Digite uma mensagem'; rosto($('orbe-demo'), o[2]);
+}
+[...$('ops').children].forEach((b, i) => b.addEventListener('click', () => mostrar(i)));
+
+// Central
+const ln = (av, n, t, tag, c = '') => `<div class="ln"><span class="av">${av}</span><div><b>${n}</b><small>${t}</small></div><span class="tag ${c}">${tag}</span></div>`;
+const br = (n, v, c) => `<div class="br"><span>${n}</span><i style="--w:${v * 50}%;--c:${c}"></i><b>${v}</b></div>`;
+const col = (n, cs) => `<div><h4>${n}<span>${cs.length}</span></h4>${cs.map(c => `<div class="card"><b>${c[0]}</b><small>${c[1]}</small>${c[2] ? `<b>${c[2]}</b>` : ''}</div>`).join('')}</div>`;
+const Q = {
+  hoje: ['Hoje', '3 conversas precisam de você', 'esperando', `<div class="hoje"><div class="cx"><h4>Precisa de você agora</h4>${ln('AS', 'Ana Souza', 'O piloto repassou: quer desconto para 20 unidades', '12 min')}${ln('CD', 'Carlos Dias', 'O piloto repassou: reclamou de atraso na entrega', '3 min')}${ln('BM', 'Beatriz Melo', 'Esperando resposta', '25 min', 'y')}</div><div class="cx"><h4>Funil agora</h4>${br('Aguardando equipe', 2, '#bb0009')}${br('Em atendimento', 1, '#c99a10')}${br('Orçamento enviado', 1, '#e08a00')}${br('Aguardando cliente', 1, '#4f74bb')}${br('Fechado', 1, '#1f8a4a')}</div></div>`],
+  funil: ['Funil', 'Arraste o cartão para mudar de etapa', 'parado', `<div class="kan" tabindex="0" aria-label="Funil de exemplo">${col('Aguardando equipe', [['Ana Souza', 'Quer desconto para 20 unidades'], ['Carlos Dias', 'Reclamou de atraso']])}${col('Em atendimento', [['Beatriz Melo', 'Perguntou o prazo de duas estantes']])}${col('Orçamento enviado', [['Rafael Lima', '4 cadeiras e 2 mesas', 'R$ 3.250,00']])}${col('Aguardando cliente', [['Júlia Prado', 'Vai medir a sala e responder', 'R$ 900,00']])}${col('Fechado', [['Paulo Reis', 'Mesa de reunião', 'R$ 2.300,00']])}</div>`],
+  agenda: ['Agenda', 'Os lembretes que você pediu ao Orbe', 'alerta', `<div class="cx">${ln('RL', 'Rafael Lima', 'Voltar a falar sobre o orçamento', 'Agora')}${ln('JP', 'Júlia Prado', 'Perguntar se mediu a sala', 'Hoje, 14h', 'y')}${ln('BM', 'Beatriz Melo', 'Confirmar o prazo das estantes', 'Amanhã, 9h', 'g')}</div>`],
+};
+function aba(k) {
+  for (const b of $('abas').children) b.setAttribute('aria-selected', b.id === 't-' + k);
+  const q = Q[k]; $('q-t').textContent = q[0]; $('q-s').textContent = q[1]; rosto($('orbe-central'), q[2]); $('q').innerHTML = q[3];
+}
+for (const b of $('abas').children) b.addEventListener('click', () => aba(b.id.slice(2)));
+
+const limpo = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+$('busca').addEventListener('input', e => {
+  const t = limpo(e.target.value.trim()); let n = 0;
+  for (const s of $('caps').children) {
+    let v = 0;
+    for (const d of s.querySelectorAll('details')) { const ok = !t || limpo(d.textContent).includes(t); d.hidden = !ok; d.open = !!t && ok; if (ok) v++; }
+    s.hidden = !v; n += v;
+  }
+  $('achou').textContent = !t ? '' : n ? `${n} ${n === 1 ? 'resposta' : 'respostas'}` : 'Nada encontrado. Tente outra palavra.';
+});
+
+$('disco').innerHTML = window.__zbDiscoSvg;
+document.querySelectorAll('.orbe[data-r]').forEach(e => rosto(e, e.dataset.r));
+mostrar(0); aba('hoje');
+
+// Orbe da capa: clique muda a carinha; sozinho, só pisca
+const FALAS = [['parado', 'Oi, aqui é o Orbe! Já preparei uma resposta.'], ['pensando', 'Deixa eu pensar numa resposta…'], ['esperando', 'Ei! Tem cliente esperando.'], ['alerta', 'Hora de voltar a falar com o Rafael!'], ['feito', 'Prontinho, mensagem enviada.']];
+let f = 0; const h = $('heroi').firstElementChild;
+$('heroi').addEventListener('click', () => { f = (f + 1) % FALAS.length; rosto(h, FALAS[f][0]); $('diz').textContent = FALAS[f][1]; });
+if (!matchMedia('(prefers-reduced-motion:reduce)').matches) setInterval(() => { if (f || document.hidden) return; rosto(h, 'piscando'); setTimeout(() => { if (!f) rosto(h, 'parado'); }, 150); }, 5200);
+
+// versão e tamanho de verdade, se o GitHub responder; o botão usa sempre o link fixo
+fetch('https://api.github.com/repos/DougPomp/ZapBerna-Updates/releases/latest').then(r => (r.ok ? r.json() : null)).then(r => {
+  if (!r || !r.tag_name) return;
+  document.querySelectorAll('[data-ver]').forEach(e => { e.textContent = 'Versão ' + r.tag_name.replace(/^v/, ''); });
+  const exe = (r.assets || []).find(a => a.name === 'ZapBerna-Instalador.exe');
+  if (exe) document.querySelectorAll('[data-mb]').forEach(e => { e.textContent = ', ' + Math.round(exe.size / 1048576) + ' MB'; });
+}).catch(() => {});
+}
 </script>
 </body>
 </html>
