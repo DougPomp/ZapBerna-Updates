@@ -39,7 +39,6 @@ Aqui ficam só a página e os instaladores. O código do app fica em outro repos
 | `index.html` | A página: apresentação, instalação, manual e o que vem a seguir |
 | `orbe.js` | Os desenhos do Orbe e do disco voador, iguais aos do app |
 | `compartilhar.jpg` | A imagem que aparece ao compartilhar o link |
-| `sitemap.xml` | O endereço da página para os buscadores |
 
 Os instaladores não levam senhas nem chaves: cada empresa preenche as suas no próprio computador.
 
