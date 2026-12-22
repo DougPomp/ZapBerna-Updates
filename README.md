@@ -37,7 +37,8 @@ Aqui ficam só a página e os instaladores. O código do app fica em outro repos
 | Arquivo | O que é |
 | --- | --- |
 | `index.html` | A página: apresentação, instalação, manual e o que vem a seguir |
-| `orbe.js` | Os desenhos do Orbe e do disco voador, iguais aos do app |
+| `orbe.js` | O Orbe que acompanha o mouse e o que toca as animações em 3D |
+| `3d/` | Imagens e vídeos do Orbe, do disco e dos ícones, feitos no Blender |
 | `compartilhar.jpg` | A imagem que aparece ao compartilhar o link |
 
 Os instaladores não levam senhas nem chaves: cada empresa preenche as suas no próprio computador.
