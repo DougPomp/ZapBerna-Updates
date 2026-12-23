@@ -23,7 +23,7 @@ Windows 10 ou 11, 64 bits. O link baixa sempre a versão mais recente da ediçã
 
 ## Como instalar
 
-1. Abra o **ZapBerna-Instalador.exe**.
+1. Na conta do Windows de quem vai usar, abra o **ZapBerna-Instalador.exe**. Não precisa da senha de administrador.
 2. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**. O aviso aparece porque o instalador ainda não tem assinatura digital.
 3. No celular, abra **Aparelhos conectados**, toque em **Conectar aparelho** e aponte para o código da tela.
 4. Preencha a **Base de conhecimento**, na Central do Orbe, e as **Integrações**, em Configurações.
