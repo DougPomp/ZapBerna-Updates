@@ -17,7 +17,7 @@ Windows 10 ou 11, 64 bits. O link baixa sempre a versão mais recente da ediçã
 | **Orbe na conversa** | Sugere respostas, melhora o seu texto, lê áudios, fotos, vídeos e arquivos, e lembra de voltar a falar |
 | **Piloto automático** | Responde os clientes com o que a empresa ensinou e chama a equipe quando é preciso |
 | **Central do Orbe** | O dia, o funil de vendas, a agenda e a memória de cada cliente |
-| **Envio para lista** | Mensagens com o nome de cada pessoa, com agendamento e resultados |
+| **Envio para lista** | Mensagens com o nome de cada pessoa, agendamento, fotos e PDFs sem dados ocultos, reenvio para quem falhou e resultados |
 | **Painel de atendimento** | Os números do dia: atendimentos, tempo de resposta e pedidos |
 | **Clientes e Produtos** | Consulta ao sistema da empresa e montagem do pedido, sob medida para cada uma |
 
