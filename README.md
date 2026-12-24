@@ -15,6 +15,7 @@ Windows 10 ou 11, 64 bits. O link baixa sempre a versão mais recente da ediçã
 | Recurso | Para que serve |
 | --- | --- |
 | **Orbe na conversa** | Sugere respostas, melhora o seu texto, lê áudios, fotos, vídeos e arquivos, e lembra de voltar a falar |
+| **Orbe na área de trabalho** | Ao minimizar o WhatsApp, o Orbe fica no Windows e avisa das mensagens num balão |
 | **Piloto automático** | Responde os clientes com o que a empresa ensinou e chama a equipe quando é preciso |
 | **Central do Orbe** | O dia, o funil de vendas, a agenda e a memória de cada cliente |
 | **Envio para lista** | Mensagens com o nome de cada pessoa, agendamento, fotos e PDFs sem dados ocultos, reenvio para quem falhou e resultados |
