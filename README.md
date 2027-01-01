@@ -16,7 +16,7 @@ Windows 10 ou 11, 64 bits. O link baixa sempre a versão mais recente da ediçã
 | --- | --- |
 | **Orbe na conversa** | Sugere respostas, melhora o seu texto, lê áudios, fotos, vídeos e arquivos, e anota na agenda o que você pedir para lembrar |
 | **Orbe na área de trabalho** | Ao minimizar o WhatsApp, o Orbe fica no Windows e avisa das mensagens num balão |
-| **Piloto automático** | Responde os clientes com o que a empresa ensinou e chama a equipe quando é preciso |
+| **Piloto automático** | Responde os clientes com o que a empresa ensinou, chama a equipe quando é preciso, traz o modo **Testar o piloto** e **Aprende com a equipe** |
 | **Meu clone** | Com o clone ligado, o Orbe escreve do seu jeito e, se você quiser, pesquisa na internet |
 | **Central do Orbe** | O dia, o funil de vendas, a agenda e a memória de cada cliente |
 | **Envio para lista** | Mensagens com o nome de cada pessoa, agendamento, fotos e PDFs sem dados ocultos, reenvio para quem falhou e resultados |
@@ -42,6 +42,8 @@ Aqui ficam só a página e os instaladores. O código do app fica em outro repos
 | `orbe.js` | O Orbe que acompanha o mouse e o que toca as animações em 3D |
 | `3d/` | Imagens e vídeos do Orbe, do disco e dos ícones, feitos no Blender |
 | `compartilhar.jpg` | A imagem que aparece ao compartilhar o link |
+| `robots.txt` | Regras para buscadores e endereço do sitemap |
+| `sitemap.xml` | Mapa do site para indexação em buscadores |
 
 Os instaladores não levam senhas nem chaves: cada empresa preenche as suas no próprio computador.
 

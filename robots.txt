@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dougpomp.github.io/ZapBerna-Updates/sitemap.xml

@@ -61,7 +61,7 @@
     let atual = vEnt || vLaco, visivel = false, quadro = 0, parou = false;
     const passo = () => {
       quadro = 0;
-      if (!visivel || parou) return;
+      if (!visivel || parou || document.hidden) return;
       if (atual.readyState >= 2) { pintar(atual); caixa.classList.add('rodando'); if (foto) foto.hidden = true; }
       if (atual === vEnt && vEnt.ended) { atual = vLaco; vLaco.currentTime = 0; tocar(); avisar(); }
       quadro = requestAnimationFrame(passo);
@@ -69,11 +69,15 @@
     const tocar = () => atual.play().catch(e => { if (e.name !== 'AbortError') { parou = true; tela.remove(); desistir(); } });
     const olho = new IntersectionObserver(([e]) => {
       visivel = e.isIntersecting && !parou;
-      if (visivel) { tocar(); if (!quadro) quadro = requestAnimationFrame(passo); } else atual.pause();
+      if (visivel && !document.hidden) { tocar(); if (!quadro) quadro = requestAnimationFrame(passo); } else atual.pause();
     }, { rootMargin: '80px' });
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) { atual.pause(); if (quadro) { cancelAnimationFrame(quadro); quadro = 0; } }
+      else if (visivel && !parou) { tocar(); if (!quadro) quadro = requestAnimationFrame(passo); }
+    });
     olho.observe(caixa);
     if (entrada) setTimeout(() => { if (!vEnt.currentTime && visivel) { parou = true; tela.remove(); desistir(); } }, 6000); // rede ruim: fica a foto
-    return { denovo() { if (!vEnt || parou) return; avisou = false; vLaco.pause(); vEnt.currentTime = 0; atual = vEnt; tocar(); } };
+    return { denovo() { if (!vEnt || parou) return; avisou = false; vLaco.pause(); vEnt.currentTime = 0; atual = vEnt; if (!document.hidden) { tocar(); if (visivel && !quadro) quadro = requestAnimationFrame(passo); } } };
   };
 
   // Orbe que acompanha o mouse: 13 giros por 5 alturas, todos desenhados no Blender.
